@@ -18,7 +18,8 @@ runs/
 *.pt
 *.onnx
 datasets/
-ml/models/
+ml/models/*
+!ml/models/vauban_detect_v3.pt
 
 # Logs
 *.log
